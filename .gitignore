@@ -1,0 +1,17 @@
+# Market data and ticker lists never leave this machine (Bloomberg terms)
+/bbg_data/
+*.parquet
+*.parquet.tmp
+*.csv
+*.xlsx
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
